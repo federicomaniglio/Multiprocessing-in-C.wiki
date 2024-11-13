@@ -1,5 +1,3 @@
-# **Processi in Linux: Cosa Sono, Come Funzionano e Come Gestirli**
-
 ## Indice dei Contenuti
 
 1. [Introduzione ai Processi in Linux](#introduzione-ai-processi-in-linux)
