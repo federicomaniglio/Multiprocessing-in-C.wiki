@@ -90,32 +90,4 @@ cat /proc/<PID>/status
 2. **Termina un Processo**: Utilizza `kill` per terminare un processo non essenziale.
 3. **Esplora `/proc`**: Accedi alla directory di un processo specifico e descrivi cosa trovi nei file `status` e `cmdline`.
 
----
 
-#### **Conclusioni**
-
-Con questa pagina, hai esplorato:
-- Cosa sono i processi in Linux e come identificarli.
-- Come visualizzare e monitorare i processi.
-- Come gestire i processi usando comandi da terminale.
-- Come Linux memorizza i dati sui processi nella directory `/proc`.
-
-Queste competenze sono fondamentali per capire la gestione dei processi in Linux e migliorare le tue capacità di amministrazione di sistema.
-
----
-
-### **3. Salvataggio e Revisione della Wiki**
-
-1. Una volta completata la pagina, clicca su **Save Page**.
-2. Rileggi la pagina per assicurarti che i comandi e la formattazione siano corretti.
-3. Se necessario, aggiungi link ad altre pagine della wiki o risorse esterne che possano essere utili.
-
----
-
-### **Suggerimenti Finali**
-
-- Usa il **formato Markdown** per evidenziare comandi, nomi di directory, e sottosezioni.
-- Aggiungi **immagini o screenshot** (se necessario) per rendere la guida più chiara. GitHub Wiki supporta l’upload di immagini tramite Markdown.
-- Ricontrolla la **formattazione e la grammatica** per mantenere la pagina professionale e leggibile.
-
-Buona scrittura!
