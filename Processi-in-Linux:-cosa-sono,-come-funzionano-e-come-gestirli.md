@@ -12,17 +12,19 @@
 
 ## Introduzione ai Processi in Linux
 
-### **Cos'è un Processo?**
-
 Un processo è un’istanza di un programma in esecuzione. In Linux, ogni volta che viene avviato un programma o un comando, il sistema crea un processo, che rappresenta una sequenza di istruzioni in corso di esecuzione.
 
-### **Tipi di Processi**
+---
+
+**Tipi di Processi**
 
 I processi in Linux possono essere distinti in due categorie principali:
 - **Processi di sistema**: gestiti dal sistema operativo e necessari per il funzionamento del sistema.
 - **Processi dell'utente**: avviati dall’utente quando esegue comandi o avvia applicazioni.
 
-### **PID e Stato del Processo**
+---
+
+**PID e Stato del Processo**
 
 Ogni processo in Linux ha un identificatore univoco chiamato **PID** (Process ID), che consente al sistema operativo di monitorarlo e gestirlo. Il PID è fondamentale per identificare e interagire con i processi.
 
