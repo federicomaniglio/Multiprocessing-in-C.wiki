@@ -9,9 +9,8 @@
 3. [Esempi di Codice per la Gestione dei Processi](#esempi-di-codice-per-la-gestione-dei-processi)
 4. [Conclusioni](#conclusioni)
 
-<br>
-<br><br>
----
+
+<br><br><br>
 
 
 
@@ -34,7 +33,7 @@ Le API POSIX forniscono una serie di interfacce standard per creare, controllare
 
 
 
----
+<br><br><br>
 
 
 
@@ -44,7 +43,7 @@ In linguaggio C, le API POSIX offrono diversi strumenti per la gestione dei proc
 
 
 
----
+<br><br><br>
 
 
 
@@ -71,7 +70,7 @@ if (pid == 0) {
 
 
 
----
+<br><br><br>
 
 
 
@@ -90,7 +89,7 @@ execl("/bin/ls", "ls", "-l", NULL);
 
 
 
----
+<br><br><br>
 
 
 
@@ -109,7 +108,7 @@ pid_t child_pid = wait(&status);  // Attende la terminazione di un figlio
 
 
 
----
+<br><br><br>
 
 
 
@@ -126,7 +125,7 @@ exit(0);  // Termina il processo corrente con successo
 
 
 
----
+<br><br><br>
 
 
 
@@ -134,7 +133,7 @@ exit(0);  // Termina il processo corrente con successo
 
 
 
----
+<br><br><br>
 
 
 
@@ -170,7 +169,7 @@ int main() {
 
 
 
----
+<br><br><br>
 
 
 
@@ -205,7 +204,7 @@ int main() {
 
 
 
----
+<br><br><br>
 
 
 
@@ -244,7 +243,7 @@ Processo figlio in esecuzione\n");
 
 
 
----
+<br><br><br>
 
 
 
