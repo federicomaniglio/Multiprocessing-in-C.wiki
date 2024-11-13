@@ -9,7 +9,11 @@
 3. [Esempi di Codice per la Gestione dei Processi](#esempi-di-codice-per-la-gestione-dei-processi)
 4. [Conclusioni](#conclusioni)
 
+
+
 ---
+
+
 
 ## Introduzione allo Standard POSIX e alle API
 
@@ -28,13 +32,21 @@ Le API POSIX definiscono il comportamento e le interfacce di programmazione per 
 
 Le API POSIX forniscono una serie di interfacce standard per creare, controllare e terminare i processi. Queste API sono fondamentali per i programmatori di sistema e vengono utilizzate per scrivere programmi che gestiscono attività in parallelo, come server, processi in background e applicazioni multitasking.
 
+
+
 ---
+
+
 
 ## Creazione e Controllo dei Processi in C tramite le API POSIX
 
 In linguaggio C, le API POSIX offrono diversi strumenti per la gestione dei processi. Le principali funzioni che ci permettono di **creare**, **controllare** e **terminare** i processi sono le seguenti:
 
+
+
 ---
+
+
 
 ### **Creazione di Processi con `fork()`**
 
@@ -57,7 +69,11 @@ if (pid == 0) {
 }
 ```
 
+
+
 ---
+
+
 
 ### **Esecuzione di Nuovi Programmi con `exec()`**
 
@@ -72,7 +88,11 @@ Esempio di utilizzo con `execl()` per eseguire il comando `ls`:
 execl("/bin/ls", "ls", "-l", NULL);
 ```
 
+
+
 ---
+
+
 
 ### **Sincronizzazione dei Processi con `wait()` e `waitpid()`**
 
@@ -87,7 +107,11 @@ int status;
 pid_t child_pid = wait(&status);  // Attende la terminazione di un figlio
 ```
 
+
+
 ---
+
+
 
 ### **Terminazione di Processi con `exit()`**
 
@@ -100,11 +124,19 @@ La funzione `exit()` termina il processo corrente, liberando le risorse associat
 exit(0);  // Termina il processo corrente con successo
 ```
 
+
+
 ---
+
+
 
 ## Esempi di Codice per la Gestione dei Processi
 
+
+
 ---
+
+
 
 ### **1. Creazione di un Processo Figlio con `fork()`**
 
@@ -136,7 +168,11 @@ int main() {
 }
 ```
 
+
+
 ---
+
+
 
 ### **2. Esecuzione di un Nuovo Programma con `exec()`**
 
@@ -167,7 +203,11 @@ int main() {
 }
 ```
 
+
+
 ---
+
+
 
 ### **3. Sincronizzazione tra Padre e Figlio con `wait()`**
 
@@ -202,7 +242,11 @@ Processo figlio in esecuzione\n");
 }
 ```
 
+
+
 ---
+
+
 
 ## Conclusioni
 
