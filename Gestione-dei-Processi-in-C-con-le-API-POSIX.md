@@ -1,11 +1,11 @@
 ## Indice dei Contenuti
 
 1. [Introduzione allo Standard POSIX e alle API](#introduzione-allo-standard-posix-e-alle-api)
-2. [Creazione e Controllo dei Processi in C tramite le API POSIX](#creazione-e-controllo-dei-processi-in-c-tramite-le-api-posix)
-    1. [Creazione di Processi con `fork()`](#creazione-di-processi-con-fork)
-    2. [Esecuzione di Nuovi Programmi con `exec()`](#esecuzione-di-nuovi-programmi-con-exec)
-    3. [Sincronizzazione dei Processi con `wait()` e `waitpid()`](#sincronizzazione-dei-processi-con-wait-e-waitpid)
-    4. [Terminazione di Processi con `exit()`](#terminazione-di-processi-con-exit)
+2. [Creazione e Controllo dei Processi in C tramite le API POSIX](#creazione-e-controllo-dei-processi-in-c-tramite-le-api-posix)  
+    1. [Creazione di Processi con `fork()`](#creazione-di-processi-con-fork)  
+    2. [Esecuzione di Nuovi Programmi con `exec()`](#esecuzione-di-nuovi-programmi-con-exec)  
+    3. [Sincronizzazione dei Processi con `wait()` e `waitpid()`](#sincronizzazione-dei-processi-con-wait-e-waitpid)  
+    4. [Terminazione di Processi con `exit()`](#terminazione-di-processi-con-exit)  
 3. [Esempi di Codice per la Gestione dei Processi](#esempi-di-codice-per-la-gestione-dei-processi)
 4. [Conclusioni](#conclusioni)
 
@@ -34,6 +34,8 @@ Le API POSIX forniscono una serie di interfacce standard per creare, controllare
 
 In linguaggio C, le API POSIX offrono diversi strumenti per la gestione dei processi. Le principali funzioni che ci permettono di **creare**, **controllare** e **terminare** i processi sono le seguenti:
 
+---
+
 ### **Creazione di Processi con `fork()`**
 
 La funzione `fork()` è il cuore della creazione dei processi in un sistema POSIX. Essa permette di generare un nuovo processo, detto **figlio**, che è una copia quasi identica del processo **padre**.
@@ -55,6 +57,8 @@ if (pid == 0) {
 }
 ```
 
+---
+
 ### **Esecuzione di Nuovi Programmi con `exec()`**
 
 Una volta che il processo figlio è stato creato con `fork()`, possiamo usare `exec()` per far eseguire al figlio un programma diverso. La famiglia di funzioni `exec()` sostituisce l'immagine del processo corrente con un nuovo programma, permettendo l'esecuzione di comandi o applicazioni esterne.
@@ -68,6 +72,8 @@ Esempio di utilizzo con `execl()` per eseguire il comando `ls`:
 execl("/bin/ls", "ls", "-l", NULL);
 ```
 
+---
+
 ### **Sincronizzazione dei Processi con `wait()` e `waitpid()`**
 
 Quando il processo padre crea un figlio, può decidere di **attendere** che il figlio termini la sua esecuzione prima di proseguire. Le funzioni `wait()` e `waitpid()` sono usate per sincronizzare il processo padre con il figlio.
@@ -80,6 +86,8 @@ Quando il processo padre crea un figlio, può decidere di **attendere** che il f
 int status;
 pid_t child_pid = wait(&status);  // Attende la terminazione di un figlio
 ```
+
+---
 
 ### **Terminazione di Processi con `exit()`**
 
@@ -95,6 +103,8 @@ exit(0);  // Termina il processo corrente con successo
 ---
 
 ## Esempi di Codice per la Gestione dei Processi
+
+---
 
 ### **1. Creazione di un Processo Figlio con `fork()`**
 
@@ -126,6 +136,8 @@ int main() {
 }
 ```
 
+---
+
 ### **2. Esecuzione di un Nuovo Programma con `exec()`**
 
 Il seguente esempio mostra come usare `fork()` per creare un processo figlio e farlo eseguire un programma esterno, come il comando `ls`.
@@ -155,6 +167,8 @@ int main() {
 }
 ```
 
+---
+
 ### **3. Sincronizzazione tra Padre e Figlio con `wait()`**
 
 In questo esempio, il processo padre attende che il figlio termini prima di proseguire.
@@ -166,12 +180,12 @@ In questo esempio, il processo padre attende che il figlio termini prima di pros
 #include <sys/wait.h>
 
 int main() {
-
-
     pid_t pid = fork();
 
     if (pid == 0) {
-        printf("Processo figlio in esecuzione\n");
+        printf("
+
+Processo figlio in esecuzione\n");
         sleep(2);  // Simula un'elaborazione
         printf("Processo figlio terminato\n");
         exit(0);
