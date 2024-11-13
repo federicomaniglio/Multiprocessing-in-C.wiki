@@ -9,8 +9,8 @@
 3. [Esempi di Codice per la Gestione dei Processi](#esempi-di-codice-per-la-gestione-dei-processi)
 4. [Conclusioni](#conclusioni)
 
-
-
+<br>
+<br><br>
 ---
 
 
@@ -258,3 +258,4 @@ Abbiamo esplorato le principali funzioni POSIX per la **gestione dei processi** 
 - **`exit()`**: per terminare un processo e restituire un codice di stato.
 
 Le API POSIX offrono strumenti fondamentali per scrivere software multitasking e gestire efficacemente il ciclo di vita dei processi, garantendo al contempo la portabilità su diversi sistemi Unix-like.
+
