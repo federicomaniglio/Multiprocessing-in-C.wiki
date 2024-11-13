@@ -32,8 +32,7 @@ Le API POSIX forniscono una serie di interfacce standard per creare, controllare
 
 
 
----
-
+<br><br><br>
 
 ## Creazione e Controllo dei Processi in C tramite le API POSIX
 
