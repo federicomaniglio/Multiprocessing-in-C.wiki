@@ -34,7 +34,7 @@ Le API POSIX forniscono una serie di interfacce standard per creare, controllare
 
 In linguaggio C, le API POSIX offrono diversi strumenti per la gestione dei processi. Le principali funzioni che ci permettono di **creare**, **controllare** e **terminare** i processi sono le seguenti:
 
-### 1. **Creazione di Processi con `fork()`**
+### **Creazione di Processi con `fork()`**
 
 La funzione `fork()` è il cuore della creazione dei processi in un sistema POSIX. Essa permette di generare un nuovo processo, detto **figlio**, che è una copia quasi identica del processo **padre**.
 
@@ -55,7 +55,7 @@ if (pid == 0) {
 }
 ```
 
-### 2. **Esecuzione di Nuovi Programmi con `exec()`**
+### **Esecuzione di Nuovi Programmi con `exec()`**
 
 Una volta che il processo figlio è stato creato con `fork()`, possiamo usare `exec()` per far eseguire al figlio un programma diverso. La famiglia di funzioni `exec()` sostituisce l'immagine del processo corrente con un nuovo programma, permettendo l'esecuzione di comandi o applicazioni esterne.
 
@@ -68,7 +68,7 @@ Esempio di utilizzo con `execl()` per eseguire il comando `ls`:
 execl("/bin/ls", "ls", "-l", NULL);
 ```
 
-### 3. **Sincronizzazione dei Processi con `wait()` e `waitpid()`**
+### **Sincronizzazione dei Processi con `wait()` e `waitpid()`**
 
 Quando il processo padre crea un figlio, può decidere di **attendere** che il figlio termini la sua esecuzione prima di proseguire. Le funzioni `wait()` e `waitpid()` sono usate per sincronizzare il processo padre con il figlio.
 
@@ -81,7 +81,7 @@ int status;
 pid_t child_pid = wait(&status);  // Attende la terminazione di un figlio
 ```
 
-### 4. **Terminazione di Processi con `exit()`**
+### **Terminazione di Processi con `exit()`**
 
 La funzione `exit()` termina il processo corrente, liberando le risorse associate e restituendo un codice di uscita che può essere utilizzato dal processo padre per determinare lo stato di completamento.
 
