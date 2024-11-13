@@ -10,8 +10,6 @@
 
 ---
 
-### **Contenuti della Pagina**
-
 #### **Introduzione ai Processi in Linux**
 
 **Cos'è un Processo?**  
@@ -24,8 +22,6 @@ In Linux, i processi possono essere classificati in:
 
 **PID e Stato del Processo**  
 Ogni processo in Linux ha un **PID** (Process ID) univoco, che consente al sistema di identificarlo e monitorarlo.
-
----
 
 #### **Visualizzare e Monitorare i Processi**
 
@@ -45,8 +41,6 @@ Ogni processo in Linux ha un **PID** (Process ID) univoco, che consente al siste
 
   Puoi anche utilizzare `htop` (se installato) per un’interfaccia più grafica e intuitiva.
 
----
-
 #### **Gestire i Processi in Linux**
 
 **Terminare un processo con `kill`**
@@ -62,8 +56,6 @@ Se il processo non risponde, puoi usare una terminazione forzata con `kill -9 <P
 
 **Esempio pratico:**  
 Identifica il PID di un processo con `ps aux`, quindi termina quel processo con il comando `kill`.
-
----
 
 #### **Directory `/proc`: Dove Sono Memorizzati i Processi**
 
@@ -81,8 +73,6 @@ Esempio di comando per visualizzare le informazioni di un processo:
 ```bash
 cat /proc/<PID>/status
 ```
-
----
 
 #### **Esempi Pratici ed Esercizi**
 
