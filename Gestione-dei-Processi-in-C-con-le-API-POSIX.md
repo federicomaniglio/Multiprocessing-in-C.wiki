@@ -10,7 +10,6 @@
 4. [Conclusioni](#conclusioni)
 
 <br><br><br>
----
 
 
 
@@ -33,8 +32,7 @@ Le API POSIX forniscono una serie di interfacce standard per creare, controllare
 
 
 
-<br><br><br>
-
+---
 
 
 ## Creazione e Controllo dei Processi in C tramite le API POSIX
@@ -43,8 +41,7 @@ In linguaggio C, le API POSIX offrono diversi strumenti per la gestione dei proc
 
 
 
-<br><br><br>
-
+---
 
 
 ### **Creazione di Processi con `fork()`**
@@ -70,8 +67,7 @@ if (pid == 0) {
 
 
 
-<br><br><br>
-
+---
 
 
 ### **Esecuzione di Nuovi Programmi con `exec()`**
@@ -89,8 +85,7 @@ execl("/bin/ls", "ls", "-l", NULL);
 
 
 
-<br><br><br>
-
+---
 
 
 ### **Sincronizzazione dei Processi con `wait()` e `waitpid()`**
@@ -108,8 +103,7 @@ pid_t child_pid = wait(&status);  // Attende la terminazione di un figlio
 
 
 
-<br><br><br>
-
+---
 
 
 ### **Terminazione di Processi con `exit()`**
