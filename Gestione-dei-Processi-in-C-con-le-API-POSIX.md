@@ -126,11 +126,9 @@ exit(0);  // Termina il processo corrente con successo
 
 
 
-<br><br><br>
 
 
-
-### **1. Creazione di un Processo Figlio con `fork()`**
+**Creazione di un Processo Figlio con `fork()`**
 
 In questo esempio, il processo padre crea un figlio che esegue un'operazione diversa, mentre il padre continua a eseguire il suo codice.
 
@@ -162,11 +160,10 @@ int main() {
 
 
 
-<br><br><br>
+---
 
 
-
-### **2. Esecuzione di un Nuovo Programma con `exec()`**
+**Esecuzione di un Nuovo Programma con `exec()`**
 
 Il seguente esempio mostra come usare `fork()` per creare un processo figlio e farlo eseguire un programma esterno, come il comando `ls`.
 
@@ -197,11 +194,10 @@ int main() {
 
 
 
-<br><br><br>
+---
 
 
-
-### **3. Sincronizzazione tra Padre e Figlio con `wait()`**
+**Sincronizzazione tra Padre e Figlio con `wait()`**
 
 In questo esempio, il processo padre attende che il figlio termini prima di proseguire.
 
@@ -215,9 +211,7 @@ int main() {
     pid_t pid = fork();
 
     if (pid == 0) {
-        printf("
-
-Processo figlio in esecuzione\n");
+        printf("Processo figlio in esecuzione\n");
         sleep(2);  // Simula un'elaborazione
         printf("Processo figlio terminato\n");
         exit(0);
