@@ -8,9 +8,9 @@
     4. [Terminazione di Processi con `exit()`](#terminazione-di-processi-con-exit)  
 3. [Esempi di Codice per la Gestione dei Processi](#esempi-di-codice-per-la-gestione-dei-processi)
 4. [Conclusioni](#conclusioni)
----
 
 <br><br><br>
+---
 
 
 
