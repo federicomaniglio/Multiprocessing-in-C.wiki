@@ -58,6 +58,8 @@ int main() {
 2. **Applicazioni server**: Per avviare nuovi processi con compiti specifici.
 3. **Script e automazione**: Rimpiazza il contesto di esecuzione senza creare nuovi processi.
 
+---
+
 
 ### E su Windows?
 
