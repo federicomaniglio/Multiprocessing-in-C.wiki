@@ -57,3 +57,8 @@ int main() {
 1. **Shell e interpreti di comandi**: Esegue programmi richiesti dall'utente.
 2. **Applicazioni server**: Per avviare nuovi processi con compiti specifici.
 3. **Script e automazione**: Rimpiazza il contesto di esecuzione senza creare nuovi processi.
+
+
+### E su Windows?
+
+Su Cygwin, che emula un ambiente Unix su Windows, puoi usare la funzione exec per eseguire comandi come su un sistema Linux. Ad esempio, se vuoi usare ls (che non è nativo su Windows), Cygwin fornisce il comando ls tramite il suo ambiente emulato. Quindi il codice non cambia!
